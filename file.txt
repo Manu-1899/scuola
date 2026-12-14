@@ -1,1 +1,38 @@
-"ciao mondo " 
+mkdir scuola
+cd scuola
+git init
+echo "ciao mondo " > file.txt
+git add .
+git commit -m "primo commit"
+git branch -M main
+git remote add origin
+git add origin https://github.com/Manu-1899/scuola.git
+git add scuola https://github.com/Manu-1899/scuola.git
+cd..
+git add scuola https://github.com/Manu-1899/scuola.git
+git clone Manu-1899@github.com:/path/to/scuola
+git pull
+cd scuola
+ls
+dir
+git
+git init
+git remote add origin https://github.com/Manu-1899/scuola
+git add .
+git commit -m "primo commit"
+echo "ciao mondo " > file.txt
+git add .
+git branch -M main
+echo "ciao mondo " > file.txt
+git add .
+git push -u origin main
+git config --global --unset credential.helper
+git push -u origin main
+git pull--rebase origin main
+git pull --rebase origin main
+git push -u origin main
+dir
+doskey / history
+get -history
+doskey / history
+doskey /history
